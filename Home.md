@@ -5,3 +5,6 @@ Welcome to the team_project wiki!
 
 ### ambe
 よろしくお願いいたします．
+
+### mamepika
+佐藤です。よろしくおねがいします。
